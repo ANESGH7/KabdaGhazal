@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم كبدة غزال</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      background: #f8f8f8;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 48px;
+      margin: 0 0 10px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    header p {
+      font-size: 20px;
+      margin: 0;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .item {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .item:hover {
+      transform: translateY(-5px);
+    }
+    .item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .item-content {
+      padding: 15px;
+    }
+    .item-content h3 {
+      margin: 0 0 5px;
+      color: #d35400;
+    }
+    .item-content p {
+      margin: 0 0 10px;
+      color: #555;
+      font-size: 14px;
+    }
+    .price {
+      font-weight: bold;
+      color: #27ae60;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- إعلان / بانر في الأعلى -->
+  <header>
+    <h1>مطعم كبدة غزال</h1>
+    <p>أفضل سندوتشات الكبدة الطازجة في المدينة 🍔</p>
+  </header>
+
+  <!-- قائمة الأصناف -->
+  <section class="menu">
+
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1606755962773-0e311b4aa3b2" alt="كبدة">
+      <div class="item-content">
+        <h3>سندوتش كبدة</h3>
+        <p>كبدة طازجة مشوية على الفحم مع توابل خاصة.</p>
+        <div class="price">10 د.ل</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1606756799724-5125da3e34d2" alt="وجبة كبدة">
+      <div class="item-content">
+        <h3>وجبة كبدة</h3>
+        <p>وجبة كاملة مع بطاطا مقلية وسلطة ومشروب.</p>
+        <div class="price">20 د.ل</div>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="سندوتش سجق">
+      <div class="item-content">
+        <h3>سندوتش سجق</h3>
+        <p>سجق حار لذيذ مع الخس والطماطم والمايونيز.</p>
+        <div class="price">12 د.ل</div>
+      </div>
+    </div>
+
+  </section>
+
+</body>
+</html>
